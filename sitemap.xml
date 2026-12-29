@@ -10,6 +10,12 @@
     <priority>1.0</priority>
 
     <image:image>
+      <image:loc>https://thehimalayanproject.in/assets/og-badri-cow-ghee.jpg</image:loc>
+      <image:title>The Himalayan Project — A2 Pure Badri Cow Ghee</image:title>
+      <image:caption>Traditional bilona-method A2 Badri Cow Ghee from grass-fed Himalayan cows in Uttarakhand, sealed in a 1-litre glass jar.</image:caption>
+    </image:image>
+
+    <image:image>
       <image:loc>https://thehimalayanproject.in/frames/ezgif-frame-192.jpg</image:loc>
       <image:title>The Himalayan Project — Badri Cow Ghee (1 Litre Glass Jar)</image:title>
       <image:caption>Signature 1-litre glass jar of pure Badri Cow Ghee surrounded by golden ghee splash.</image:caption>
