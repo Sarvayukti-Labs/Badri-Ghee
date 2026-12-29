@@ -4,4 +4,4 @@ User-agent: *
 Allow: /
 Disallow: /the_himalayan_project_badri_cow_ghee.html
 
-Sitemap: https://badrighee.in/sitemap.xml
+Sitemap: https://www.badrighee.in/sitemap.xml
