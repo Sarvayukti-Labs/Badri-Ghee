@@ -1,0 +1,21 @@
+{
+  "name": "The Himalayan Project — Badri Cow Ghee",
+  "short_name": "Badri Ghee",
+  "description": "Pure A2 bilona Badri Cow Ghee from the high valleys of Uttarakhand.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9ED",
+  "theme_color": "#1E3F2B",
+  "icons": [
+    {
+      "src": "assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

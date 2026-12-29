@@ -1,0 +1,7 @@
+# robots.txt for The Himalayan Project — Badri Cow Ghee
+
+User-agent: *
+Allow: /
+Disallow: /the_himalayan_project_badri_cow_ghee.html
+
+Sitemap: https://thehimalayanproject.in/sitemap.xml
